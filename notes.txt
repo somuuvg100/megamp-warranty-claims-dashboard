@@ -1,6 +1,6 @@
 Megamp Internship Assignment — Notes
 Project: Battery Warranty Claims Dashboard
-Author: Somashankar (USN: 4VV23CI102)
+Author: Somashankar
 
 1. WHAT I WOULD ADD WITH MORE TIME
 ---------------------------------
