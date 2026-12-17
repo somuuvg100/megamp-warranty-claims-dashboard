@@ -2,7 +2,7 @@
 
 A standalone, offline-ready warranty claims service desk dashboard and one-page Azure backend proposal built for the **Megamp Internship Technical Assignment**.
 
-**Author:** Somashankar (`4VV23CI102`)
+**Author:** Somashankar
 
 ---
 
@@ -13,6 +13,7 @@ A standalone, offline-ready warranty claims service desk dashboard and one-page 
 | `index.html` | Single-file Battery Warranty Claims Dashboard (HTML, CSS, vanilla JS — no frameworks or CDNs). |
 | `proposal.pdf` | One-page backend architecture proposal covering Microsoft Azure hosting, schema, RBAC, API endpoints, and rollout plan. |
 | `notes.txt` | Planned enhancements, known limitations, and AI tools disclosure. |
+| `screenshots/` | Desktop (`1280×900`) and mobile (`375×812`) dashboard output previews. |
 
 ---
 
@@ -38,3 +39,14 @@ Double-click `index.html` (or open it directly in any modern web browser). No se
 * **Cloud Stack:** Azure App Service (REST API), Azure SQL / PostgreSQL Flexible Server (claims + audit trail), Azure Blob Storage (battery failure photos), and Azure Monitor (~`$35–$50/mo` factory estimate, compared against self-hosted trade-offs).
 * **Data Model:** 5 relational tables (`users`, `customers`, `batteries`, `claims`, `claim_status_history`) with performance indexes on `claim_no`, `serial`, `status`, and `claim_date`.
 * **Security & RBAC:** Microsoft Entra ID / JWT login, HTTPS/TLS, role-based API checks (`Viewer`, `Service Engineer`, `Approver / Manager`, `Admin`), and immutable status history logging.
+
+---
+
+## Screenshots
+
+### Desktop View (`1280×900`)
+![Desktop Dashboard View](screenshots/desktop.png)
+
+### Mobile View (`375×812`)
+![Mobile Dashboard View](screenshots/mobile.png)
+
