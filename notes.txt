@@ -1,0 +1,26 @@
+Megamp Internship Assignment — Notes
+Project: Battery Warranty Claims Dashboard
+Author: Somashankar (USN: 4VV23CI102)
+
+1. WHAT I WOULD ADD WITH MORE TIME
+---------------------------------
+- Backend API integration: Replace the local array/localStorage store with fetch() calls to the proposed Azure App Service REST API (GET /claims, GET /claims/{id}, POST /claims, PATCH /claims/{id}/status).
+- Login and role-based access control (RBAC): Authenticate staff with Microsoft Entra ID / JWT and enforce role permissions (Viewer, Service Engineer, Approver/Manager, Admin) on the server.
+- Add and edit claim form: Let service staff raise new warranty claims with serial-number validation and automatic warranty-period checks against manufacture date.
+- Photo upload and inspection remarks: Allow engineers to upload battery failure photos (to Azure Blob Storage) and record inspection or rejection notes.
+- (service level agreement) SLA and overdue alerts: Highlight claims waiting in "New" or "Inspection" beyond target SLA days so service bottlenecks are caught early.
+- Email / SMS notifications: Automatically notify dealers and customers when a claim moves to Inspection, Approved, or Rejected.
+- Analytics and trends: Add charts showing defect trends by battery model, city, and manufacturing batch_code to feed quality insights back to production.
+- CSV export & mobile card view: Add one-click CSV export for filtered views and an optional stacked card view on phones for inspecting dense claim details without horizontal scrolling.
+- Automated tests & pagination: Add unit tests for workflow/filter helpers, (Continuous Integration) CI browser checks, and server-side pagination for high claim volumes.
+
+2. KNOWN LIMITATIONS
+--------------------
+- Local-only data: The 15 seeded claims live in the browser and persist only in localStorage on the current device; clearing browser data or switching devices restores the default 15 claims.
+- No real authentication or backend: Any user opening index.html can trigger status transitions; real RBAC (Role‑Based Access Control, )and the claim_status_history audit trail require the backend outlined in proposal.pdf.
+- Fixed demo actions: New claims cannot be created from the UI yet, and status transitions do not prompt for remarks or photos.
+
+3. AI TOOLS USED
+----------------
+- I used Google Antigravity (powered by Gemini) to help scaffold, structure, and refine the HTML/CSS/JavaScript dashboard in index.html, format the one-page backend proposal in proposal.pdf, and run automated Chrome checks across desktop and mobile (375px) viewports.
+- I reviewed, tested in the browser, and verified every section of the code and architecture myself, and I understand how each part works so I can explain and modify it directly.
